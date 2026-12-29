@@ -53,6 +53,6 @@ If this policy changes, we will update the date above and email beta testers abo
 
 &nbsp;
 
-**Contact:** noahjones136@gmail.com
+**Contact:** info@wandernav.app
 
 &nbsp;
