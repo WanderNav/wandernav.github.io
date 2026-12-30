@@ -244,3 +244,7 @@ ol {
     font-size: 2rem;
     margin: 0;
 }
+
+main > section + section {
+    margin-top: 1.5rem;
+}
